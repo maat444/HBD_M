@@ -8,8 +8,8 @@
 
 body {
     font-family: 'Berkshire Swash', cursive, 'Arial', sans-serif;
-    background-color: #ffd6e7;
-    color: #ff4d94;
+    background-color: #AFEEEE;
+    color: #7B68EE;
 }
 
 .container {
@@ -96,7 +96,7 @@ h1 {
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    background: rgba(255, 77, 148, 0.9);
+    background: rgba(127, 214, 230, 0.9);
     border: 2px solid #fff;
     color: white;
     cursor: pointer;
@@ -111,7 +111,7 @@ h1 {
 
 .audio-control:hover {
     transform: scale(1.1);
-    background: rgba(255, 77, 148, 1);
+    background: rgb(100, 76, 156);
 }
 
 .audio-control:active {
@@ -122,7 +122,8 @@ h1 {
     line-height: 1;
 }
 
-.social-links {
+/* Desabilitado link de facebook */
+/*.social-links {
     position: fixed;
     top: 20px;
     right: 20px;
@@ -150,7 +151,7 @@ h1 {
 .fb-icon {
     margin-right: 8px;
     font-size: 1.2em;
-}
+} */
 
 /* Media Queries para dispositivos móviles */
 @media (max-width: 768px) {
@@ -195,7 +196,7 @@ h1 {
         font-size: 0.9em;
     }
     
-    .social-links {
+    /* .social-links {
         top: 10px;
         right: 10px;
     }
@@ -203,7 +204,7 @@ h1 {
     .facebook-link {
         padding: 6px 12px;
         font-size: 0.8em;
-    }
+    } */
 }
 
 /* Orientación específica para móviles */

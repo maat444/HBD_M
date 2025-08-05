@@ -21,8 +21,8 @@ document.addEventListener('DOMContentLoaded', function() {
             ticks: 60,
             zIndex: 10000,
             colors: [
-                '#ff9dd1', '#ff6b6b', '#ffcc5c', '#88d8b0', 
-                '#00FFFF', '#ffeead', '#ff6f69', '#ffcc5c'
+                '#FF00FF', '#FA8072', '#FFD700', '#88d8b0', 
+                '#4169E1', '#ffeead', '#00FF7F', '#8A2BE2'
             ],
             shapes: ['circle', 'square']
         };
